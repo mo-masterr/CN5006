@@ -11,7 +11,7 @@ const sum = num1 + num2
 console.log('The sum of '+num1+' and '+num2+' is: '+sum);
 
 //example 2:
-const promt = require('prompt-sync')();
+const prompt = require('prompt-sync')();
 console.log('starting')
 const name = prompt('Enter your name: ');
 console.log('Hello, ${name}');
